@@ -1,9 +1,9 @@
-import UserCard from "./Components/UserCard";
+import Users from "./Components/Users";
 
 const App = () => {
     return (
       <>
-      <UserCard />
+       <Users />
       </>
     );
   };
